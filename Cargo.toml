@@ -27,6 +27,7 @@ japanese = []
 korean = []
 portuguese = []
 spanish = []
+german = []
 
 all-languages = [
     "chinese-simplified",
@@ -37,7 +38,8 @@ all-languages = [
     "japanese",
     "korean",
     "portuguese",
-    "spanish"
+    "spanish",
+    "german"
 ]
 
 [dependencies]
